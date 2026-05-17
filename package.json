@@ -1,0 +1,36 @@
+{
+  "name": "evernote-yinxiang-china-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for 印象笔记 (Yinxiang/Evernote China) with full read/search/create/update support",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "evernote-yinxiang-china-mcp": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "client.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "yinxiang",
+    "evernote",
+    "china",
+    "notes",
+    "model-context-protocol",
+    "claude",
+    "claude-code"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/evernote-yinxiang-china-mcp.git"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "evernote": "^2.0.5",
+    "zod": "^3.25.0"
+  }
+}
